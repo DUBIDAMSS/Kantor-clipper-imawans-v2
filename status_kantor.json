@@ -1,1 +1,1 @@
-{"tahap": "RISET", "pesan": "Agen Riset memeriksa perintah terbaru di chat Telegram...", "waktu": "18:48 WITA"}
+{"tahap": "ERROR", "pesan": "GAGAL di tahap RISET: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))", "waktu": "18:48 WITA"}
